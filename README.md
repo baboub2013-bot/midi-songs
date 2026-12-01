@@ -26,6 +26,11 @@ midi-songs/
 │   ├── golden hour.mid
 │   ├── her.mid
 │   └── this is what falling in love feels like.mid
+├── Julie Doiron/
+│   └── August 10.mid
+├── Kane Parsons/
+│   ├── Do You Like Air Conditioning.mid
+│   └── Still Life.mid
 ├── Koji Kondo/
 │   └── Great Fairy Fountain.mid
 ├── Molina/
@@ -34,6 +39,8 @@ midi-songs/
 │   └── it's like i'm not even here.mid
 ├── Pixies/
 │   └── Where Is My Mind.mid
+├── Pogo/
+│   └── Forget.mid
 ├── Roar/
 │   ├── Christmas Kids.mid
 │   └── I Can't Handle Change.mid
@@ -108,6 +115,19 @@ midi-songs/
 | her | [View MIDI](./JVKE/her.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/JVKE/her.mid) |
 | this is what falling in love feels like | [View MIDI](./JVKE/this%20is%20what%20falling%20in%20love%20feels%20like.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/JVKE/this%20is%20what%20falling%20in%20love%20feels%20like.mid) |
 
+### Julie Doiron
+
+| Song | File | Direct RAW link |
+| --- | --- | --- |
+| August 10 | [View MIDI](./Julie%20Doiron/August%2010.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Julie%20Doiron/August%2010.mid) |
+
+### Kane Parsons
+
+| Song | File | Direct RAW link |
+| --- | --- | --- |
+| Do You Like Air Conditioning | [View MIDI](./Kane%20Parsons/Do%20You%20Like%20Air%20Conditioning.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Kane%20Parsons/Do%20You%20Like%20Air%20Conditioning.mid) |
+| Still Life | [View MIDI](./Kane%20Parsons/Still%20Life.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Kane%20Parsons/Still%20Life.mid) |
+
 ### Koji Kondo
 
 | Song | File | Direct RAW link |
@@ -131,6 +151,14 @@ midi-songs/
 | Song | File | Direct RAW link |
 | --- | --- | --- |
 | Where Is My Mind? | [View MIDI](./Pixies/Where%20Is%20My%20Mind.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Pixies/Where%20Is%20My%20Mind.mid) |
+
+### Pogo
+
+| Song | File | Direct RAW link |
+| --- | --- | --- |
+| Forget (accurate MIDI) | [View MIDI](./Pogo/Forget.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Pogo/Forget.mid) |
+
+**Compatibility note:** This supplied `Forget` MIDI contains a non-standard MIDI data byte and may not open in every MIDI player. The original file has been preserved unchanged.
 
 ### Roar
 
