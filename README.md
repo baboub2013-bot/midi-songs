@@ -50,6 +50,8 @@ midi-songs/
 │   └── I Can't Handle Change.mid
 ├── s0rrow/
 │   └── unhappy.mid
+├── Sematary/
+│   └── Raging Wolf.mid
 ├── Sheet Music Boss/
 │   └── Rush E (Playable).mid
 ├── Silo & Steven Cranberry/
@@ -192,6 +194,12 @@ midi-songs/
 | Song | File | Direct RAW link |
 | --- | --- | --- |
 | unhappy | [View MIDI](./s0rrow/unhappy.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/s0rrow/unhappy.mid) |
+
+### Sematary
+
+| Song | File | Direct RAW link |
+| --- | --- | --- |
+| Raging Wolf (organ excerpt) | [View MIDI](./Sematary/Raging%20Wolf.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Sematary/Raging%20Wolf.mid) |
 
 ### Sheet Music Boss
 
