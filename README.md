@@ -46,6 +46,8 @@ midi-songs/
 │   └── I Can't Handle Change.mid
 ├── s0rrow/
 │   └── unhappy.mid
+├── Sheet Music Boss/
+│   └── Rush E (Playable).mid
 ├── Silo & Steven Cranberry/
 │   └── meaningful love.mid
 ├── The Little Dippers/
@@ -174,6 +176,12 @@ midi-songs/
 | Song | File | Direct RAW link |
 | --- | --- | --- |
 | unhappy | [View MIDI](./s0rrow/unhappy.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/s0rrow/unhappy.mid) |
+
+### Sheet Music Boss
+
+| Song | File | Direct RAW link |
+| --- | --- | --- |
+| Rush E (Playable) | [View MIDI](./Sheet%20Music%20Boss/Rush%20E%20%28Playable%29.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Sheet%20Music%20Boss/Rush%20E%20%28Playable%29.mid) |
 
 ### Silo & Steven Cranberry
 
