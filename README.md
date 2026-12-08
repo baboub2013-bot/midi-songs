@@ -44,6 +44,8 @@ midi-songs/
 ├── Roar/
 │   ├── Christmas Kids.mid
 │   └── I Can't Handle Change.mid
+├── s0rrow/
+│   └── unhappy.mid
 ├── Silo & Steven Cranberry/
 │   └── meaningful love.mid
 ├── The Little Dippers/
@@ -166,6 +168,12 @@ midi-songs/
 | --- | --- | --- |
 | Christmas Kids | [View MIDI](./Roar/Christmas%20Kids.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Roar/Christmas%20Kids.mid) |
 | I Can't Handle Change | [View MIDI](./Roar/I%20Can%27t%20Handle%20Change.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Roar/I%20Can%27t%20Handle%20Change.mid) |
+
+### s0rrow
+
+| Song | File | Direct RAW link |
+| --- | --- | --- |
+| unhappy | [View MIDI](./s0rrow/unhappy.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/s0rrow/unhappy.mid) |
 
 ### Silo & Steven Cranberry
 
