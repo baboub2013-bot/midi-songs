@@ -6,6 +6,8 @@ A collection of **MIDI files** organized by artist, with direct downloads and **
 
 ```text
 midi-songs/
+├── Cafuné/
+│   └── Tek It.mid
 ├── Cuntsniffer/
 │   └── Meant to Be.mid
 ├── Estelle/
@@ -64,6 +66,12 @@ midi-songs/
 ```
 
 ## 🎵 Available songs
+
+### Cafuné
+
+| Song | File | Direct RAW link |
+| --- | --- | --- |
+| Tek It | [View MIDI](./Cafun%C3%A9/Tek%20It.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Cafun%C3%A9/Tek%20It.mid) |
 
 ### Cuntsniffer
 
