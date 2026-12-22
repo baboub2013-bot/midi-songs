@@ -39,6 +39,8 @@ midi-songs/
 │   └── Hey Kids.mid
 ├── mthu/
 │   └── it's like i'm not even here.mid
+├── Nintendo/
+│   └── Editing a Mii (TV).mid
 ├── Pixies/
 │   └── Where Is My Mind.mid
 ├── Pogo/
@@ -161,6 +163,12 @@ midi-songs/
 | Song | File | Direct RAW link |
 | --- | --- | --- |
 | it's like i'm not even here | [View MIDI](./mthu/it%27s%20like%20i%27m%20not%20even%20here.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/mthu/it%27s%20like%20i%27m%20not%20even%20here.mid) |
+
+### Nintendo
+
+| Song | File | Direct RAW link |
+| --- | --- | --- |
+| Editing a Mii (TV) (Wii U Mii Maker) | [View MIDI](./Nintendo/Editing%20a%20Mii%20%28TV%29.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Nintendo/Editing%20a%20Mii%20%28TV%29.mid) |
 
 ### Pixies
 
