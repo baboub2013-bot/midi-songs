@@ -24,6 +24,8 @@ midi-songs/
 │   └── Comfort Chain.mid
 ├── Jack Stauber/
 │   └── Oh Klahoma.mid
+├── Josh Augustin/
+│   └── Unnamed Shopping Muzak.mid
 ├── JVKE/
 │   ├── golden hour.mid
 │   ├── her.mid
@@ -124,6 +126,12 @@ midi-songs/
 | Song | File | Direct RAW link |
 | --- | --- | --- |
 | Oh Klahoma | [View MIDI](./Jack%20Stauber/Oh%20Klahoma.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Jack%20Stauber/Oh%20Klahoma.mid) |
+
+### Josh Augustin
+
+| Song | File | Direct RAW link |
+| --- | --- | --- |
+| Unnamed Shopping Muzak (The Oldest View: The Rolling Giant, WIP) | [View MIDI](./Josh%20Augustin/Unnamed%20Shopping%20Muzak.mid) | [Download / RAW](https://raw.githubusercontent.com/baboub2013-bot/midi-songs/main/Josh%20Augustin/Unnamed%20Shopping%20Muzak.mid) |
 
 ### JVKE
 
